@@ -7,6 +7,7 @@
 | Page behavior | Plain JavaScript | No framework. Pages work without it for reading |
 | Web server | Python's built-in HTTP server | Prototype-grade by design. See [Architecture](architecture.md) |
 | Research and shaping | Google Gemini | Replaceable. A second engine on another model and search was built to prove it |
+| Embeddings | `gemini-embedding-001`, 768 numbers per text, cut to 384 for the browser | One model for stories, iDIGs and Tune statements. See [Methodology](methodology.md) |
 | Search | Serper | Also replaceable |
 | Database | Supabase (Postgres) | Observers' saved items, invite codes and usage records. Anonymous: no names, no emails |
 | Encryption | AES-GCM, key held in the hosting settings | Encryption at rest. Not end-to-end, and documented as such |

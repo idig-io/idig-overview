@@ -39,7 +39,7 @@ flowchart LR
 
 **The site.** Pages are plain HTML written by Python. They need no JavaScript to read, so search engines and AI agents see the same thing a person does. JavaScript adds Tune, saving and sync.
 
-**Tune.** Each subject and feed has plain-language statements in three groups: how it works, what it is like, and who is involved. The stories are re-ranked by comparing meaning, using vectors computed in advance, entirely in the browser. A fourth, exploratory dimension, Wonder, leads toward awe and not toward an answer.
+**Tune and vectors.** Each subject and feed has plain-language statements in three groups: how it works, what it is like, and who is involved. Stories, curated iDIGs and statements are all embedded into one vector space with a single model, in advance. The stories are then re-ranked by cosine similarity to the statements the observer ticked, entirely in the browser. A fourth, exploratory dimension, Wonder, leads toward awe and not toward an answer. The full method is in [Methodology](methodology.md).
 
 **Saving.** The server holds what an observer saves, encrypted with AES-GCM using a key held only in the hosting settings. The browser keeps a copy for display and for reading what is already open when the connection drops. Every save, note and delete goes through one function that undoes the edit if the server does not confirm it, so what you see and what is stored cannot drift apart.
 

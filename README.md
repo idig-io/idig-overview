@@ -32,11 +32,17 @@ The full list is in [Principles](docs/principles.md).
 | | |
 |---|---|
 | **Read** | One stream across 14 subjects and 42 feeds, refreshed every morning. Reading needs no key and no account. |
-| **Tune** | Plain-language statements about how a subject works, what it is like and who is involved. Tick the ones you are drawn to and the stream re-ranks itself by meaning, in your browser. Nothing about your choices is sent to the server. |
+| **Tune** | Plain-language statements about how a subject works, what it is like and who is involved. Tick the ones you are drawn to and the stream re-ranks itself by meaning, using vectors, in your browser. Nothing about your choices is sent to the server. See [Methodology](docs/methodology.md). |
 | **DIG** | A DIG is a structured, sourced look at one subject: what is established, what is contested, what is missing, and trails to follow. Curators publish them. |
 | **Save** | Bookmark stories and DIGs, add notes, and keep them on any device with a free Observer Key. |
 
 ![A curated iDIG: sourced, labelled as AI-assisted, with the curator's own note](assets/curated-idig.png)
+
+## The method: meaning as vectors
+
+Stories, curated iDIGs and the plain-language Tune statements are all placed in one vector space by a single embedding model. A statement can then be compared directly to a story, so "what does this person want to see" becomes a question of distance, computed on the observer's own device from what they ticked. Nothing is learned from their behavior, which is why there is nothing to track.
+
+Vectors rank and shortlist. They never decide what is true or what is published: a model check judges scope, named patterns connect DIGs, and a person approves every published page. Read the full method in [Methodology](docs/methodology.md).
 
 ## How it is built, in short
 
@@ -47,7 +53,7 @@ The full list is in [Principles](docs/principles.md).
 | **App** | TypeScript, built with Vite: search, DIG on demand, My DIGs. |
 | **Data** | Supabase (Postgres) holds observers' saved items, encrypted at rest with AES-GCM. Content (feeds, stories, DIGs) is files in the repository. |
 | **Hosting** | Railway serves the site and redeploys on every push to `main`. A daily GitHub Action builds the feeds. |
-| **Models** | Google Gemini for research and shaping. Serper for search. |
+| **Models** | Google Gemini for research and shaping, and for the embeddings behind Tune. Serper for search. |
 | **Tests** | More than 700 automated Python tests and browser tests that drive real Chrome. |
 
 More detail: [Architecture](docs/architecture.md) and [Tech stack](docs/tech-stack.md).
