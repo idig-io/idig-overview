@@ -32,17 +32,19 @@ The full list is in [Principles](docs/principles.md).
 | | |
 |---|---|
 | **Read** | One stream across 14 subjects and 42 feeds, refreshed every morning. Reading needs no key and no account. |
-| **Tune** | Plain-language statements about how a subject works, what it is like and who it affects. Tick the ones you are drawn to and the stream re-ranks itself by meaning, using vectors, in your browser. Nothing about your choices is sent to the server. See [Methodology](docs/methodology.md). |
-| **DIG** | A DIG is a structured, sourced look at one subject: what is established, what is contested, what is missing, and trails to follow. Curators publish them. |
+| **Tune** | Plain-language statements grouped by pillar: how a subject works, what it is like, who it affects. Tick the ones you are drawn to and the stream re-ranks itself by meaning, using vectors, in your browser. Nothing about your choices is sent to the server. See [Methodology](docs/methodology.md). |
+| **DIG** | A DIG is a structured, sourced look at one subject through the four pillars: what is established, what is contested, what is missing, and trails to follow. Curators publish them. |
 | **Save** | Bookmark stories and DIGs, add notes, and keep them on any device with a free Observer Key. |
 
 ![A curated iDIG: sourced, labelled as AI-assisted, with the curator's own note](assets/curated-idig.png)
 
-## The method: meaning as vectors
+## The method: four pillars, trails and vectors
 
-Stories, curated iDIGs and the plain-language Tune statements are all placed in one vector space by a single embedding model. A statement can then be compared directly to a story, so "what does this person want to see" becomes a question of distance, computed on the observer's own device from what they ticked. Nothing is learned from their behavior, which is why there is nothing to track.
+This is the core of why iDIG exists. A subject is explored through four pillars: **Semantic** (ideas, concepts, mechanisms), **Experiential** (lived experience and practice), **Social** (people, institutions, competing interests) and **Wonder** (questions that invite contemplation beyond what evidence can resolve). Each pillar opens **trails**, follow-up questions that go somewhere the story did not.
 
-Vectors rank and shortlist. They never decide what is true or what is published: a model check judges scope, named patterns connect DIGs, and a person approves every published page. Read the full method in [Methodology](docs/methodology.md).
+Vectors read the meaning in the words of the content. They find and rank trails so that a reader is offered complementary directions across the pillars, never just the most popular one. The same vectors let a reader tune their stream by the pillars, on their own device, with nothing sent to the server and nothing learned from their behavior.
+
+Vectors rank and shortlist. They never decide what is true or what is published: a model check judges scope, and a person approves every published page. Read the full method in [Methodology](docs/methodology.md).
 
 ## How it is built, in short
 
