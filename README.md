@@ -32,7 +32,7 @@ The full list is in [Principles](docs/principles.md).
 | | |
 |---|---|
 | **Read** | One stream across 14 subjects and 42 feeds, refreshed every morning. Reading needs no key and no account. |
-| **Tune** | Plain-language statements about how a subject works, what it is like and who is involved. Tick the ones you are drawn to and the stream re-ranks itself by meaning, using vectors, in your browser. Nothing about your choices is sent to the server. See [Methodology](docs/methodology.md). |
+| **Tune** | Plain-language statements about how a subject works, what it is like and who it affects. Tick the ones you are drawn to and the stream re-ranks itself by meaning, using vectors, in your browser. Nothing about your choices is sent to the server. See [Methodology](docs/methodology.md). |
 | **DIG** | A DIG is a structured, sourced look at one subject: what is established, what is contested, what is missing, and trails to follow. Curators publish them. |
 | **Save** | Bookmark stories and DIGs, add notes, and keep them on any device with a free Observer Key. |
 

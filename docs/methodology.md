@@ -10,7 +10,7 @@ Three kinds of things get a vector:
 
 - **Stories.** Every story in every feed is embedded when the daily run builds the pages.
 - **iDIGs.** Each approved, curated iDIG is embedded once. Only new ones are sent, so approving one more costs a fraction of a cent.
-- **Tune statements.** The plain-language statements that observers tick, such as "The story explains a mechanism" or "It is about who holds the power".
+- **Tune statements.** The plain-language statements that observers tick, such as "How something actually works, step by step", "A personal story or first-hand account" or "Who gains, who loses, and who decides".
 
 Because all three live in the same space, a statement can be compared directly to a story.
 
@@ -22,7 +22,7 @@ The statements are written in three groups, so that an observer can say what the
 |---|---|
 | **Semantic** | How does it work? |
 | **Experiential** | What is it like? |
-| **Social** | Who is involved? |
+| **Social** | Who does it affect? |
 
 A fourth, exploratory dimension, **Wonder**, does not resolve into an answer. It leads toward awe. It is still being worked out.
 
